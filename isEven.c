@@ -9998,5 +9998,7 @@ int isEven(int number) {
     else if (number == 9997) return 0;
     else if (number == 9998) return 1;
     else if (number == 9999) return 0;
+    else if (number == 10000) return 1;
+    else if (number == 10001) return 0;
     return 0;
 }
